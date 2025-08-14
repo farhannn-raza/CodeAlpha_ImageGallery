@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeAlpha Image Gallery | Farhan Raza</title>
+  <link rel="stylesheet" href="style.css"/>
+  <meta name="description" content="A responsive image gallery built with HTML, CSS, and JavaScript during the CodeAlpha Frontend Internship.">
+</head>
+<body>
+  <!-- 
+    Project: CodeAlpha - Image Gallery
+    Author: Farhan Raza
+    Built for: CodeAlpha Frontend Development Internship (Aug–Sept 2025)
+  -->
+
+  <header class="header">
+    <h1>Image Gallery</h1>
+    <p class="subtitle">CodeAlpha • Farhan Raza</p>
+  </header>
+
+  <main class="gallery">
+    <div class="gallery-item"><img src="https://picsum.photos/id/1015/600/400" alt="Nature 1"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1016/600/400" alt="Nature 2"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1020/600/400" alt="Nature 3"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1024/600/400" alt="Nature 4"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1025/600/400" alt="Nature 5"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1031/600/400" alt="Nature 6"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1035/600/400" alt="Nature 7"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1039/600/400" alt="Nature 8"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1043/600/400" alt="Nature 9"></div>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" alt="Selected">
+    <div id="caption" class="caption"></div>
+  </div>
+
+  <footer class="footer">
+    <p>Developed by Farhan Raza • CodeAlpha Internship</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
